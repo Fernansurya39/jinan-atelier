@@ -1,0 +1,31 @@
+node_modules/
+*.log
+.DS_Store
+
+# Local browser profiles, evidence, and operational notes.
+/.taste-skill/
+/audit/
+/qa/
+/release/
+/DEPLOYMENT.md
+/QA.md
+
+# Local WordPress backups and credentials.
+/.local/
+/backups/
+/wp-content/uploads/
+wp-config.php
+wp-config-local.php
+.env
+.env.*
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.zip
+*.tar
+*.tar.gz
+*.pem
+*.key
+*.pfx
+*.p12

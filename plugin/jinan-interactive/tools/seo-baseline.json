@@ -1,0 +1,50 @@
+{
+  "/": {
+    "id": 2736,
+    "layout_sha256": "961281671acad228fa5f486808a0c4aae08e0cb7f4079b92b6ff2d9723962a90",
+    "fields": {
+      "_thinkrank_meta_description": "JINAN ATELIER Membangun Ruang, Menghidupkan Nilai Studio desain arsitektur dan interior yang menghadirkan solusi desain islami yang estetis, fungsional, dan…"
+    }
+  },
+  "/about-us/": {
+    "id": 2729,
+    "layout_sha256": "2a2a9aeab32d134797323a7f6cbda777831775ce788fd7d87544297c04748ea1",
+    "fields": {
+      "_thinkrank_meta_description": "Discover the Creative Minds Behind DaForma Interiors Happy Client 4,000+ Years of Experience 30+ Project Done 98% Client Ratings 4.7 Who we are Where…",
+      "rank_math_description": "Years of Experience"
+    },
+    "image": "2025/04/psychologist-office-interior.jpg"
+  },
+  "/contact-us/": {
+    "id": 2733,
+    "layout_sha256": "a19a3ce145c0cc65023504f35b305c15a792c1eb7ad80d56435626e68a3a9995",
+    "fields": {
+      "_thinkrank_meta_description": "Start the conversation to established good relationship and business. Have Questions? Our Interior Design Team Can Help Get in touch Schedule a Consultation…",
+      "rank_math_description": "Head Office"
+    },
+    "image": "2025/04/interior-design-of-dinning-room-interior-with-round-table-personal-accessories-home-decor-template-1.jpg"
+  },
+  "/tentang-kami/": {
+    "id": 1176,
+    "layout_sha256": "e30717d548159493d922d196121330afb7a6cb64d45ad17f9092864f1756c3dd",
+    "fields": {
+      "_thinkrank_meta_description": "Filosofi nama \"Jinan Atelier\" \"Jinan\" (جِنَان)Dalam bahasa Arab, Jinan berarti taman-taman surga atau kebun yang rimbun dan indah. Filosofi ini menggambarkan…"
+    },
+    "image": "2025/03/logo-jinan-atelier-1-1024x212.webp"
+  },
+  "/kontak-kami/": {
+    "id": 1179,
+    "layout_sha256": "e4986b4f83c02edd3e1658df03c6e0d4e3fa84e7ba439688de916b0c4597ce1a",
+    "fields": {
+      "_thinkrank_meta_description": "Kontak Kami Anda bisa hubungi kami melalui nomor, email maupun sosial media kami Whatsapp 0813-3018-2930 Telepon 0813-3018-2930 Email cs@jinanatelier.com…"
+    }
+  },
+  "/faq/": {
+    "id": 2725,
+    "layout_sha256": "1c73298b99c6bc68430b2cb5f86e915ae16d10f3054cd342e15edd4a3c7d324d",
+    "fields": {
+      "_thinkrank_meta_description": "Frequently ask questions. Common Questions Most Popular Questions Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec…",
+      "rank_math_description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo."
+    }
+  }
+}

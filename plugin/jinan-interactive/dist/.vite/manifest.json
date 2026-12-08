@@ -1,0 +1,81 @@
+{
+  "_client-CrowJ5J7.js": {
+    "file": "assets/client-CrowJ5J7.js",
+    "name": "client"
+  },
+  "_preload-helper-PPVm8Dsz.js": {
+    "file": "assets/preload-helper-PPVm8Dsz.js",
+    "name": "preload-helper"
+  },
+  "node_modules/gsap/ScrollTrigger.js": {
+    "file": "assets/ScrollTrigger-D_by9TBS.js",
+    "name": "ScrollTrigger",
+    "src": "node_modules/gsap/ScrollTrigger.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/gsap/SplitText.js": {
+    "file": "assets/SplitText-ByywgO4N.js",
+    "name": "SplitText",
+    "src": "node_modules/gsap/SplitText.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/gsap/index.js": {
+    "file": "assets/gsap-BmURElnN.js",
+    "name": "gsap",
+    "src": "node_modules/gsap/index.js",
+    "isDynamicEntry": true
+  },
+  "node_modules/lenis/dist/lenis.mjs": {
+    "file": "assets/lenis-WptSJutQ.js",
+    "name": "lenis",
+    "src": "node_modules/lenis/dist/lenis.mjs",
+    "isDynamicEntry": true
+  },
+  "src/gallery.tsx": {
+    "file": "assets/gallery-DKsLTrHV.js",
+    "name": "gallery",
+    "src": "src/gallery.tsx",
+    "isEntry": true,
+    "isDynamicEntry": true,
+    "imports": [
+      "_client-CrowJ5J7.js"
+    ]
+  },
+  "src/motion.ts": {
+    "file": "assets/motion-BStD_2dL.js",
+    "name": "motion",
+    "src": "src/motion.ts",
+    "isEntry": true,
+    "imports": [
+      "_preload-helper-PPVm8Dsz.js"
+    ],
+    "dynamicImports": [
+      "node_modules/gsap/index.js",
+      "node_modules/gsap/ScrollTrigger.js",
+      "node_modules/gsap/SplitText.js",
+      "node_modules/lenis/dist/lenis.mjs"
+    ]
+  },
+  "src/portfolio.tsx": {
+    "file": "assets/portfolio-CDHatSWT.js",
+    "name": "portfolio",
+    "src": "src/portfolio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_client-CrowJ5J7.js"
+    ]
+  },
+  "src/studio.ts": {
+    "file": "assets/studio-Cb6cPTkq.js",
+    "name": "studio",
+    "src": "src/studio.ts",
+    "isEntry": true,
+    "imports": [
+      "_preload-helper-PPVm8Dsz.js"
+    ],
+    "dynamicImports": [
+      "src/gallery.tsx",
+      "src/portfolio.tsx"
+    ]
+  }
+}
